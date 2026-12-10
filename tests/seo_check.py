@@ -19,6 +19,8 @@ def pages() -> dict:
     for f in PUBLIC.rglob("*.html"):
         rel = "/" + f.relative_to(PUBLIC).as_posix()
         path = "/" if rel == "/index.html" else rel.removesuffix("/index.html").removesuffix(".html")
+        if path.startswith("/r/"):
+            continue  # unlisted, noindex prospect reports
         out[path] = f.read_text(encoding="utf-8")
     return out
 

@@ -117,6 +117,9 @@ def write_sitemap(pages: list[dict]) -> None:
     urls = "".join(
         f"<url><loc>{SITE}{p['path'] if p['path'] != '/' else '/'}</loc><lastmod>{p.get('updated', today)}</lastmod></url>"
         for p in pages if p["path"] != "/404" and "noindex" not in p.get("robots", "")
+    ) + "".join(
+        f"<url><loc>{SITE}/audits/{d.name}</loc><lastmod>{today}</lastmod></url>"
+        for d in sorted((OUT / "audits").glob("*/")) if (d / "index.html").exists()
     )
     (OUT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',

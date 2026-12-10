@@ -168,7 +168,7 @@ TEMPLATE = """
     <h2>Method</h2>
     <p>{n_prompts} unbranded buyer questions, written the way an owner would ask an AI assistant. Each question was asked 3 times on ChatGPT with web search on, twice on Google AI Mode and once on Gemini, from a US location, through live scraped answers between 9 and 10 December 2026. A vendor counts as named when any of its names appears in the answer text. Citations are the links each answer returned. This is a small sample: treat rates as directional, and expect them to shift as models and sources change.</p>
     <details><summary>The {n_prompts} questions</summary><ol>{prompt_list}</ol></details>
-    <p>Want this for your category? <a href="/ai-visibility-audit">Get a free AI visibility audit</a>.</p>
+    <p>Per-vendor results: <a href="/audits">public audits for 10 vendors</a>. Want this for your category? <a href="/ai-visibility-audit">Get a free AI visibility audit</a>.</p>
   </div>
 </section>
 </article>
