@@ -1,0 +1,50 @@
+<!--meta {"title": "Free AI Visibility Audit for Software Companies | Nexteps", "description": "Free AI visibility audit: how often ChatGPT, Google AI Mode and Gemini recommend you vs. competitors, the questions you lose, and why. In 2 days.", "path": "/ai-visibility-audit", "schema": [{"@type": "Service", "name": "Free AI visibility audit", "serviceType": "AI visibility audit", "provider": {"@id": "https://www.nexteps.ca/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "A one-page measured report of how often ChatGPT (search on), Google AI Mode and Gemini name a software company for real buyer questions, compared with its competitors, with the sources cited and an AI crawler access check."}]} -->
+
+<section class="page-head">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Free AI visibility audit</span>
+      <h1>See exactly where AI sends your buyers.</h1>
+      <p class="lead">We ask ChatGPT, Google AI Mode and Gemini the questions your buyers ask, several times each, and show you how often you're named, who's named instead, and why.</p>
+      <ul class="prose" style="padding-left:1.2em">
+        <li>Your mention rate per engine, vs. your top competitors</li>
+        <li>Every buyer question you lose, with who wins it</li>
+        <li>The pages the engines cited to build those answers</li>
+        <li>Whether AI crawlers can read your site</li>
+        <li>The first three fixes, in order of impact</li>
+      </ul>
+      <p class="muted small">Measured from live answers and labelled with sample sizes. Delivered as a one-page PDF within 2 business days. Yours to keep, no obligation.</p>
+    </div>
+    <form id="audit-form" class="form-card" action="/api/audit-request" method="post" novalidate>
+      <h2 style="font-size:1.5rem">Request your audit</h2>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required maxlength="120"></div>
+      <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200"><span class="hint">The report is sent here.</span></div>
+      <div class="field"><label for="f-site">Company website</label><input id="f-site" name="website" inputmode="url" placeholder="yourcompany.com" required maxlength="300"></div>
+      <div class="field"><label for="f-comp">Main competitors <span class="muted">(optional)</span></label><input id="f-comp" name="competitors" placeholder="e.g. Jobber, Housecall Pro" maxlength="500"></div>
+      <div class="field"><label for="f-notes">Anything we should know? <span class="muted">(optional)</span></label><textarea id="f-notes" name="notes" rows="3" maxlength="2000" placeholder="Markets you sell into, the buyer you care most about…"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="f-hp">Leave empty</label><input id="f-hp" name="company_url" tabindex="-1" autocomplete="off"></div>
+      <button class="btn" type="submit">Send me my audit</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+      <p class="muted small">We use your details only to prepare and send your audit and to follow up about it. See our <a href="/privacy">privacy note</a>.</p>
+    </form>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Sample findings</span>
+      <h2>What an audit looks like</h2>
+      <p class="muted">From our field service software study (72 live answers, Dec 2026). Your audit is built the same way for your category.</p>
+    </div>
+    <table class="ledger">
+      <thead><tr><th>Buyer question</th><th>Named most</th><th>Sources the engines cited</th></tr></thead>
+      <tbody>
+        <tr><td>"What is the best field service management software for a small HVAC company?"</td><td>Housecall Pro 6/6, Jobber 6/6, FieldEdge 5/6</td><td>hvacsoftwareinside.com, goodlisticle.com, inferse.com</td></tr>
+        <tr><td>"Field service software that integrates well with QuickBooks for a small business"</td><td>Jobber 6/6, Housecall Pro 6/6, Kickserv 5/6</td><td>skillmammoth.com, fieldservicetools.com, pipelineon.com</td></tr>
+        <tr><td>"Best field service software for commercial mechanical and fire protection contractors"</td><td>BuildOps 6/6, ServiceTrade 6/6, simPRO 6/6</td><td>servicetrade.com, inspectpoint.com, buildops.com (mostly vendors' own guides)</td></tr>
+      </tbody>
+    </table>
+    <p class="cta-row"><a class="btn btn-ghost" href="/research/field-service-software-ai-visibility-2026">Read the full study</a></p>
+  </div>
+</section>
